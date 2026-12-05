@@ -40,7 +40,9 @@ title: deerhnt GitHub Page
 - [Go to Github](https://github.com/deerhnt/ipsurv)
 - [Documentation site](https://deerhnt.github.io/ipsurv/)
 
-## IpServer - Simple server that supports TCP, UDP, SSL, HTTP, and HTTPS protocols
+## IpServer
+
+> Simple server that supports TCP, UDP, SSL, HTTP, and HTTPS protocols
 
 - [Go to PyPI page](https://pypi.org/project/ipserver/)
 - [Go to Github](https://github.com/deerhnt/ipserver)
