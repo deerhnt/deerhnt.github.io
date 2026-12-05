@@ -11,25 +11,30 @@ title: deerhnt GitHub Page
   - [DH Diff Github](https://github.com/deerhnt/dh-tools/tree/master/dh-diff)
 
 - [DH Text Converter Online Tool](https://deerhnt.github.io/dh-text-converter/)
-  - [DH Text Converter](https://github.com/deerhnt/dh-tools/tree/master/dh-text-converter)
-
+  - [DH Text Converter Github](https://github.com/deerhnt/dh-tools/tree/master/dh-text-converter)
 
 - [DH Tools Github](https://github.com/deerhnt/dh-tools/)
 
-## sagrep - Lint and validate source code
+## sagrep
+
+> Lint and validate source code
 
 - [Go to PyPI page](https://pypi.org/project/sagrep/)
 - [Go to Github](https://github.com/deerhnt/sagrep)
 - [Documentation site](https://sagrep.deerh.workers.dev/)
 
-## tskel - Generates declaration outlines and class diagrams
+## tskel
+
+> Generates declaration outlines and class diagrams
 
 - [Go to PyPI page](https://pypi.org/project/tskel/)
 - [Go to Github](https://github.com/deerhnt/tskel)
 - [Documentation site](https://tskel.deerh.workers.dev/)
 
 
-## IpSurv - Investigation tools for surveying IP addresses
+## IpSurv
+
+> Investigation tools for surveying IP addresses
 
 - [Go to PyPI page](https://pypi.org/project/ipsurv/)
 - [Go to Github](https://github.com/deerhnt/ipsurv)
